@@ -1,0 +1,12 @@
+{
+  // Web de Web Rescue para apps hechas con IA (HTML estático, sin build).
+  // En Cloudflare: Build command VACÍO · Deploy command: npx wrangler deploy
+  "name": "web-rescue",
+  "compatibility_date": "2026-12-12",
+  "assets": {
+    "directory": "./public/"
+  },
+  "routes": [
+    { "pattern": "webrescue.andresrendon.com", "custom_domain": true }
+  ]
+}
