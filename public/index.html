@@ -11,15 +11,17 @@
 <meta name="theme-color" content="#F6F8FB">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Cpath d=%27M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z%27 fill=%27%230B1220%27/%3E%3Cpath d=%27m17 24 5 5 9-10%27 fill=%27none%27 stroke=%27%2340C4F5%27 stroke-width=%274%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
 <style>
-/* Hallmark · job: join the beta waitlist · shape: centred product story, opened by an animated scene strip · genre: modern-minimal · theme: custom (by request: the Pulse NFC Studio layout, Web Rescue colours)
+/* Hallmark · job: join the beta waitlist · shape: centred product story, opened by an animated scene strip · genre: modern-minimal · theme: custom (by request: the Pulse NFC Studio layout, darker and more technical, Web Rescue colours)
  * hero: Settled, centred card of scenes · nav: wordmark left, one filled pill right · footer: plain, wordmark over two links · imagery: drawn scenes and a sample report, no photographs · signature: the scan line crossing the app
  * axes: light/grotesk-sans/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, a security pitch reads like any scanner; the hero shows the app being checked step by step instead of a score dashboard */
 /* Hallmark · waive 6b · the owner asked to match the Pulse NFC Studio page · centred hero is that layout */
 /* Hallmark · waive 85 · job: join the beta waitlist · the sign-up is the product's only action today */
+/* Hallmark · waive 78 · the owner asked for small type and tight spacing · section heads stay modest under the hero */
 /* Hallmark · waive 77 · the steps band copies the Pulse NFC Studio page · a short three-step strip is the point */
 @font-face{font-family:"Inter";src:url("fonts/inter-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Inter";src:url("fonts/inter-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Inter";src:url("fonts/inter-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
 :root{
   color-scheme:light;
@@ -27,12 +29,12 @@
   --ink:#0B1220; --ink-2:#3F4A5A; --ink-3:#5E6978;
   --brand:#40C4F5; --action:#0A5AD0; --action-hover:#0848AA; --on-action:#FFFFFF;
   --danger:#C62828; --danger-bg:#FDECEC; --warn:#9A5B00; --warn-bg:#FFF3DF; --ok:#137A43; --ok-bg:#E6F6EC;
-  --night:#0E1522; --on-night:#EEF2F7; --on-night-2:#AAB4C3;
-  --font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --text-sm:.9375rem; --text-md:1.0625rem; --text-lead:1.1875rem; --text-title:1.25rem;
-  --text-section:clamp(1.75rem,2.4vw + 1rem,2.5rem); --text-display:clamp(2.2rem,5vw + .5rem,3.5rem);
-  --radius:20px; --radius-lg:28px; --container:1100px; --gutter:24px;
-  --shadow:0 18px 50px rgba(11,18,32,.07); --shadow-action:0 12px 28px rgba(10,90,208,.28); --veil:rgba(11,18,32,.45); --shadow-sheet:0 -10px 40px rgba(11,18,32,.18); --focus-night:#7FD8FA;
+  --night:#0A101B; --night-2:#111A28; --night-line:rgba(127,216,250,.08); --night-edge:#22324A; --on-night:#EEF2F7; --on-night-2:#A9B4C4;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --text-xs:.8125rem; --text-sm:.875rem; --text-md:.9375rem; --text-lead:1.0625rem; --text-title:1.0625rem;
+  --text-section:clamp(1.375rem,1.4vw + 1rem,1.875rem); --text-display:clamp(1.9rem,3vw + 1rem,2.75rem);
+  --radius:14px; --radius-lg:20px; --container:1100px; --gutter:24px;
+  --shadow:0 18px 50px rgba(11,18,32,.07); --shadow-action:0 12px 28px rgba(10,90,208,.28); --veil:rgba(11,18,32,.45); --shadow-sheet:0 -10px 40px rgba(11,18,32,.18); --focus-night:#7FD8FA; --shadow-stage:0 0 0 1px #22324A,0 24px 60px rgba(0,0,0,.35);
   --ease:cubic-bezier(.16,1,.3,1);
 }
 html,body{overflow-x:clip}
@@ -43,12 +45,12 @@ p{text-wrap:pretty}
 a{color:var(--action)}a:hover{color:var(--action-hover)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--action);outline-offset:3px;transition:none}
 .wrap{max-width:var(--container);margin:0 auto;padding:0 var(--gutter)}
-.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border:0;border-radius:999px;background:var(--action);color:var(--on-action);font:600 1rem/1 var(--font);text-decoration:none;cursor:pointer;transition:background-color .2s var(--ease)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border:0;border-radius:10px;background:var(--action);color:var(--on-action);font:600 .9375rem/1 var(--font);text-decoration:none;cursor:pointer;transition:background-color .2s var(--ease)}
 .btn:hover{background:var(--action-hover);color:var(--on-action)}
 .btn:active{transform:translateY(1px)}
 button:disabled{opacity:.5;cursor:not-allowed}
 .close a:focus-visible,.close button:focus-visible{outline-color:var(--focus-night)}
-.btn.big{width:100%;max-width:420px;min-height:52px;font-size:1.0625rem;box-shadow:var(--shadow-action)}
+.btn.big{min-height:48px;padding:0 28px;font-size:1rem;box-shadow:var(--shadow-action)}
 .s-ink{stroke:var(--ink)}.s-soft{stroke:var(--line-2)}.s-brand{stroke:var(--brand)}.s-danger{stroke:var(--danger)}.s-ok{stroke:var(--ok)}
 .f-ink{fill:var(--ink)}.f-paper{fill:var(--paper)}.f-soft{fill:var(--line)}.f-soft2{fill:var(--line-2)}.f-brand{fill:var(--brand)}.f-danger{fill:var(--danger)}.f-ok{fill:var(--ok)}.f-action{fill:var(--action)}.f-on{fill:var(--on-action)}
 [hidden]{display:none!important}
@@ -64,11 +66,13 @@ button:disabled{opacity:.5;cursor:not-allowed}
 <body>
 
 <style>
-.top{border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px}
-.mark{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;font-size:1.25rem;letter-spacing:-0.01em}
+.top{background:var(--night);border-bottom:1px solid var(--night-edge)}
+.top .mark{color:var(--on-night)}.top .mark path.f-ink{fill:var(--on-night)}
+.top .btn:focus-visible{outline-color:var(--focus-night)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
+.mark{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;font-size:1.0625rem;letter-spacing:-0.01em}
 .mark:hover{color:var(--ink)}
-.mark svg{width:34px;height:34px}
+.mark svg{width:28px;height:28px}
 </style>
 <header class="top">
 <div class="wrap">
@@ -81,26 +85,36 @@ button:disabled{opacity:.5;cursor:not-allowed}
 </header>
 
 <style>
-.hero{max-width:760px;margin:0 auto;padding:48px var(--gutter) 72px;text-align:center}
-.hero h1{font-weight:700;font-size:var(--text-display);letter-spacing:-0.02em}
-.hero .lead{margin:16px auto 0;font-size:var(--text-lead);color:var(--ink-2);max-width:500px}
-.stage{position:relative;margin:36px auto 0;max-width:520px;background:var(--paper);border-radius:var(--radius-lg);padding:24px 20px 20px;box-shadow:var(--shadow)}
+.hero-band{background:var(--night);color:var(--on-night);background-image:linear-gradient(var(--night-line) 1px,transparent 1px),linear-gradient(90deg,var(--night-line) 1px,transparent 1px);background-size:32px 32px}
+.hero-band a:focus-visible,.hero-band button:focus-visible{outline-color:var(--focus-night)}
+.hero{max-width:760px;margin:0 auto;padding:40px var(--gutter) 48px;text-align:center}
+.status{display:inline-flex;align-items:center;gap:8px;font:500 var(--text-xs)/1 var(--mono);color:var(--brand);border:1px solid var(--night-edge);border-radius:999px;padding:8px 12px;margin-bottom:20px}
+.hero h1{font-weight:700;font-size:var(--text-display);letter-spacing:-0.02em;color:var(--on-night)}
+.hero .lead{margin:12px auto 0;font-size:var(--text-lead);color:var(--on-night-2);max-width:460px}
+.stage{position:relative;margin:28px auto 0;max-width:460px;background:var(--paper);color:var(--ink);border-radius:var(--radius-lg);padding:16px 16px 16px;box-shadow:var(--shadow-stage)}
 .stage svg.scene-art{display:block;width:100%;height:auto}
 .caption{font-size:var(--text-sm);color:var(--ink-3);margin-top:8px;min-height:24px}
 .caption b{color:var(--ink);font-weight:600}
 .ticks{display:flex;justify-content:center;gap:4px;margin-top:12px}
 .tick{width:16px;height:3px;border-radius:2px;background:var(--line-2);transition:background-color .3s var(--ease)}
 .tick.on{background:var(--ink)}
-.hero .btn.big{margin-top:28px}
-.beta-pill{display:inline-block;margin-top:24px;background:var(--paper-2);border-radius:999px;padding:8px 20px;font-weight:600}
-.beta-pill b{color:var(--action)}
-.made{font-size:var(--text-sm);color:var(--ink-3);margin-top:12px}
+.hero .btn.big{margin-top:24px}
+.trust{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 20px;margin:16px 0 0;padding:0;list-style:none;font-size:var(--text-sm);color:var(--on-night-2)}
+.trust li{display:inline-flex;align-items:center;gap:8px}
+.made{font:500 var(--text-xs)/1.5 var(--mono);color:var(--on-night-2);margin-top:20px}
 </style>
 <main id="inicio">
+<div class="hero-band">
 <section class="hero">
+
 <h1>Tu app hecha con IA, sin agujeros.</h1>
 <p class="lead">Encontramos los fallos de tu app y te dejamos el arreglo listo.</p>
 <button type="button" class="btn big" data-open>Quiero revisar mi app</button>
+<ul class="trust">
+<li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="s-brand" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Acceso solo de lectura</li>
+<li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="s-brand" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Tú apruebas cada cambio</li>
+<li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="s-brand" aria-hidden="true"><path d="M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Primera revisión gratis</li>
+</ul>
 
 <div class="stage" aria-roledescription="carrusel" aria-label="Cómo trabaja Web Rescue">
 
@@ -160,49 +174,50 @@ button:disabled{opacity:.5;cursor:not-allowed}
 <div class="ticks" aria-hidden="true"><span class="tick on"></span><span class="tick"></span><span class="tick"></span><span class="tick"></span><span class="tick"></span><span class="tick"></span></div>
 </div>
 
-<div class="beta-pill">Beta <b>gratis</b> con plazas limitadas</div>
-<p class="made">Para apps hechas con Claude, Lovable, Cursor, Bolt o Replit.</p>
+<p class="made">funciona con claude, lovable, cursor, bolt y replit</p>
 </section>
+</div>
 
 <style>
 .band{background:var(--paper-2)}
-.band .wrap,.plain .wrap{padding-top:80px;padding-bottom:80px}
+.band .wrap,.plain .wrap{padding-top:56px;padding-bottom:56px}
 .sec-title{font-size:var(--text-section);font-weight:700;letter-spacing:-0.015em;text-align:center}
 .sec-lead{text-align:center;color:var(--ink-2);max-width:560px;margin:12px auto 0}
-.steps{display:flex;justify-content:center;align-items:flex-start;gap:4px;margin-top:36px}
+.steps{display:flex;justify-content:center;align-items:flex-start;gap:4px;margin-top:24px}
 .step{flex:0 0 96px;text-align:center}
-.step .ico{width:76px;height:76px;margin:0 auto;background:var(--paper);border-radius:26px;display:grid;place-items:center}
-.step b{display:block;font-weight:600;font-size:1.125rem;margin-top:12px}
-.step span{display:block;font-size:var(--text-sm);color:var(--ink-3);margin-top:2px}
-.arrow{flex:0 0 20px;margin-top:28px}
+.step .ico{width:60px;height:60px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:16px;display:grid;place-items:center}
+.step b{display:block;font-weight:600;font-size:var(--text-md);margin-top:8px}
+.step span{display:block;font:500 var(--text-xs)/1.4 var(--mono);color:var(--ink-3);margin-top:4px}
+.arrow{flex:0 0 20px;margin-top:20px}
 </style>
 <section class="band" id="como">
 <div class="wrap">
 <h2 class="sec-title">Así de fácil</h2>
 <div class="steps">
-<div class="step"><div class="ico"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="s-ink" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div><b>Conecta</b><span>tu proyecto</span></div>
+<div class="step"><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="s-ink" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div><b>Conecta</b><span>github</span></div>
 <svg class="arrow s-soft" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-<div class="step"><div class="ico"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="s-ink" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div><b>Revisa</b><span>en minutos</span></div>
+<div class="step"><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="s-ink" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div><b>Revisa</b><span>~5 min</span></div>
 <svg class="arrow s-soft" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-<div class="step"><div class="ico"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="s-ink" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></div><b>Arregla</b><span>con un clic</span></div>
+<div class="step"><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="s-ink" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></div><b>Arregla</b><span>1 clic</span></div>
 </div>
 </div>
 </section>
 
 <style>
-.report{max-width:860px;margin:36px auto 0;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px}
+.report{max-width:760px;margin:24px auto 0;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:20px 24px}
 .report-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line)}
 .tagline{font-size:var(--text-sm);color:var(--ink-3)}
 .sample{display:inline-block;font-size:.8125rem;font-weight:600;background:var(--paper-2);color:var(--ink-2);border-radius:999px;padding:4px 12px;margin-left:8px}
-.app-name{font-weight:700;font-size:var(--text-title);margin-top:4px}
-.score{font-weight:700;font-size:2.5rem;line-height:1;text-align:right}
+.app-name{font:500 var(--text-md)/1.3 var(--mono);margin-top:4px}
+.score{font:500 2rem/1 var(--mono);text-align:right}
 .score small{font-size:1rem;color:var(--ink-3);font-weight:400}
 .risk{font-size:var(--text-sm);color:var(--danger);font-weight:600;text-align:right;margin-top:4px}
-.find{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}
+.find{display:flex;gap:16px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
 .find:last-child{border-bottom:0;padding-bottom:0}
-.lvl{flex:none;font-size:.8125rem;font-weight:600;padding:4px 12px;border-radius:999px}
+.lvl{flex:none;width:64px;text-align:center;font:500 var(--text-xs)/1 var(--mono);padding:4px 0;border-radius:6px}
 .lvl.c{background:var(--danger-bg);color:var(--danger)}.lvl.a{background:var(--warn-bg);color:var(--warn)}.lvl.m{background:var(--paper-2);color:var(--ink-2)}
-.find h3{font-size:1.0625rem;font-weight:600}
+.find h3{font-size:var(--text-md);font-weight:600}
+.find .loc{font:500 var(--text-xs)/1.4 var(--mono);color:var(--ink-3)}
 .find p{margin:4px 0 0;color:var(--ink-2);font-size:var(--text-sm)}
 </style>
 <section class="plain" id="informe">
@@ -213,39 +228,37 @@ button:disabled{opacity:.5;cursor:not-allowed}
 <div><div class="tagline">Informe <span class="sample">Ejemplo</span></div><div class="app-name">mi-app-de-recetas</div></div>
 <div><div class="score">42<small>/100</small></div><div class="risk">Riesgo alto</div></div>
 </div>
-<div class="find"><span class="lvl c">Crítico</span><div><h3>Clave secreta a la vista</h3><p>Tu clave de pagos se ve desde el navegador.</p></div></div>
-<div class="find"><span class="lvl a">Alto</span><div><h3>Base de datos abierta</h3><p>Cualquiera puede leer los datos de tus usuarios.</p></div></div>
-<div class="find"><span class="lvl a">Alto</span><div><h3>Login que se puede saltar</h3><p>Una página privada se abre sin entrar.</p></div></div>
-<div class="find"><span class="lvl m">Medio</span><div><h3>Pagos sin verificar</h3><p>Se puede activar una cuenta sin pagar.</p></div></div>
+<div class="find"><span class="lvl c">Crítico</span><div><h3>Clave secreta a la vista</h3><p class="loc">app/pagos.js:12</p></div></div>
+<div class="find"><span class="lvl a">Alto</span><div><h3>Base de datos abierta</h3><p class="loc">supabase/users: RLS off</p></div></div>
+<div class="find"><span class="lvl a">Alto</span><div><h3>Login que se puede saltar</h3><p class="loc">/premium sin sesión</p></div></div>
+<div class="find"><span class="lvl m">Medio</span><div><h3>Pagos sin verificar</h3><p class="loc">api/webhook sin firma</p></div></div>
 </div>
 </div>
 </section>
 
 <style>
-.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:36px;padding:0;list-style:none}
-.checks li{display:flex;gap:12px;align-items:center;background:var(--paper);border-radius:16px;padding:16px 20px}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px;margin-top:24px;padding:0;list-style:none}
+.checks li{display:flex;gap:12px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:var(--text-md)}
 .checks svg{flex:none}
 </style>
 <section class="band" id="revisa">
 <div class="wrap">
 <h2 class="sec-title">Qué revisa</h2>
 <ul class="checks">
-<li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Claves a la vista</li>
-<li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Supabase y Firebase</li>
-<li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Login y páginas privadas</li>
-<li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Pagos con Stripe</li>
-<li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Datos personales y RGPD</li>
-<li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Formularios y archivos</li>
-<li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Librerías con fallos</li>
-<li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Fallos en producción</li>
+<li><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Claves a la vista</li>
+<li><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Supabase y Firebase</li>
+<li><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Login y páginas privadas</li>
+<li><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Pagos con Stripe</li>
+<li><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Datos personales y RGPD</li>
+<li><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Fallos en producción</li>
 </ul>
 </div>
 </section>
 
 <style>
-.faq{max-width:860px;margin:32px auto 0}
-.faq details{border-bottom:1px solid var(--line);padding:20px 0}
-.faq summary{cursor:pointer;font-weight:600;font-size:1.0625rem;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+.faq{max-width:760px;margin:16px auto 0}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:var(--text-md);list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";color:var(--ink-3);font-weight:400;font-size:1.4rem;line-height:1}
 .faq details[open] summary::after{content:"−"}
@@ -257,22 +270,21 @@ button:disabled{opacity:.5;cursor:not-allowed}
 <div class="faq">
 <details><summary>¿Necesito saber programar?</summary><p>No. Cada problema viene explicado en lenguaje normal y el arreglo viene hecho.</p></details>
 <details><summary>¿Tocáis mi código sin permiso?</summary><p>Nunca. Proponemos el cambio y tú decides si lo aceptas.</p></details>
-<details><summary>¿Con qué apps funciona?</summary><p>Con apps hechas con Claude, Lovable, Cursor, Bolt o Replit que tengan su código en GitHub.</p></details>
 <details><summary>¿Cuánto cuesta?</summary><p>La beta es gratis. Los precios se anunciarán antes de cobrar nada.</p></details>
 </div>
 </div>
 </section>
 
 <style>
-.close{background:var(--night);color:var(--on-night);text-align:center}
-.close .wrap{padding-top:88px;padding-bottom:88px}
+.close{background:var(--night);color:var(--on-night);text-align:center;background-image:linear-gradient(var(--night-line) 1px,transparent 1px),linear-gradient(90deg,var(--night-line) 1px,transparent 1px);background-size:32px 32px}
+.close .wrap{padding-top:64px;padding-bottom:64px}
 .close h2{font-size:var(--text-section);font-weight:700;letter-spacing:-0.015em;max-width:620px;margin:0 auto}
-.close p{color:var(--on-night-2);margin:16px auto 28px;max-width:480px}
+.close p{color:var(--on-night-2);margin:12px auto 24px;max-width:480px}
 </style>
 <section class="close">
 <div class="wrap">
 <h2>Revisa tu app antes de que lo haga otro.</h2>
-<p>Abrimos la beta por tandas. Tu primera revisión es gratis.</p>
+<p>Tu primera revisión es gratis.</p>
 <button type="button" class="btn" data-open>Apuntarme a la beta</button>
 </div>
 </section>
