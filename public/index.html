@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Web Rescue, revisa la seguridad de tu app hecha con IA</title>
-<meta name="description" content="Web Rescue revisa tu app hecha con Claude, Lovable o Cursor, te explica cada riesgo en lenguaje normal y te deja el arreglo listo para aprobar. Beta gratuita.">
+<meta name="description" content="Web Rescue revisa la seguridad y la velocidad de tu app hecha con Claude, Lovable o Cursor, te explica cada riesgo en lenguaje normal y te deja el arreglo listo para aprobar. Beta gratuita.">
 <meta property="og:title" content="Web Rescue: tu app hecha con IA, revisada">
 <meta property="og:description" content="Encuentra los agujeros de tu app antes que nadie y arréglalos con un clic.">
 <meta property="og:type" content="website">
@@ -232,6 +232,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
 <div class="find"><span class="lvl a">Alto</span><div><h3>Base de datos abierta</h3><p class="loc">supabase/users: RLS off</p></div></div>
 <div class="find"><span class="lvl a">Alto</span><div><h3>Login que se puede saltar</h3><p class="loc">/premium sin sesión</p></div></div>
 <div class="find"><span class="lvl m">Medio</span><div><h3>Pagos sin verificar</h3><p class="loc">api/webhook sin firma</p></div></div>
+<div class="find"><span class="lvl m">Medio</span><div><h3>Lenta en el móvil</h3><p class="loc">LCP 4,8 s en 4G</p></div></div>
 </div>
 </div>
 </section>
@@ -250,7 +251,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
 <li><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Login y páginas privadas</li>
 <li><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Pagos con Stripe</li>
 <li><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Datos personales y RGPD</li>
-<li><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Fallos en producción</li>
+<li><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path class="f-ink" d="M24 4 40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="s-brand" d="m17 24 5 5 9-10" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Velocidad y Core Web Vitals</li>
 </ul>
 </div>
 </section>
